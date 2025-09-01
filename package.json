@@ -1,0 +1,30 @@
+{
+  "name": "practice-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JustSkorob/9.1-Homework.git"
+  },
+  "keywords": [
+    "game"
+  ],
+  "author": "JS",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JustSkorob/9.1-Homework/issues"
+  },
+  "homepage": "https://github.com/JustSkorob/9.1-Homework#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3"
+  },
+  "dependencies": {
+    "core-js": "^3.45.1"
+  }
+}
